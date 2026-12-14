@@ -9,7 +9,7 @@
       "client_info": {
         "mobilesdk_app_id": "1:703522021767:android:42661d899fc160a4e3f322",
         "android_client_info": {
-          "package_name": "Com.Aarohi.AI"
+          "package_name": "com.Aarohi.AI"
         }
       },
       "oauth_client": [
@@ -17,8 +17,24 @@
           "client_id": "703522021767-hqf9l56rpm8juvpu44lou2auecp3bpuq.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
-            "package_name": "Com.Aarohi.AI",
+            "package_name": "com.Aarohi.AI",
             "certificate_hash": "ca16c9f2b83c08eb48fc591942d54d27e2911fd1"
+          }
+        },
+        {
+          "client_id": "703522021767-i2no7sem5mhov8aof47vgblhnus8mbvq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.Aarohi.AI",
+            "certificate_hash": "9adc0a835873a502a1c86bfa0ba850d3f8681a9b"
+          }
+        },
+        {
+          "client_id": "703522021767-tql1mqnm6plto8amh1prmdqji60n75vt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.Aarohi.AI",
+            "certificate_hash": "11b389c67976cd255d8f52531cc4e0eff78bcf08"
           }
         },
         {
@@ -35,7 +51,7 @@
         "appinvite_service": {
           "other_platform_oauth_client": [
             {
-              "client_id": "703522021767-uehh90vmi75ab66pcm33ugh850hmiuol.apps.googleusercontent.com",
+              "client_id": "703522021767-m546kn7cl2jool3amr70vmgk2cteguts.apps.googleusercontent.com",
               "client_type": 3
             }
           ]
